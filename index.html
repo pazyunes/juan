@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Suelos del Norte — Mantenimiento profesional de espacios verdes para barrios cerrados y empresas. Paisajismo, corte, poda, riego y servicios integrales." />
+  <meta name="keywords" content="mantenimiento espacios verdes, paisajismo, jardinería, barrios cerrados, parquización, corte de césped, poda, riego" />
+  <meta property="og:title" content="Suelos del Norte — Mantenimiento de Espacios Verdes" />
+  <meta property="og:description" content="Cuidamos los espacios verdes de los barrios y empresas más exigentes de la zona norte." />
+  <meta property="og:type" content="website" />
+  <title>Suelos del Norte — Mantenimiento de Espacios Verdes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2 C 9 9, 6 16, 16 30 C 26 16, 23 9, 16 2 Z" fill="currentColor"/>
+            <path d="M16 30 L 16 14" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>Suelos del Norte</strong>
+          <small>Espacios verdes</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contacto" class="btn btn-primary btn-cta-header">Pedir presupuesto</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO + CARRUSEL ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide is-active" style="background-image:url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1920&q=80&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1920&q=80&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=1920&q=80&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1920&q=80&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=1920&q=80&auto=format&fit=crop')"></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Mantenimiento profesional · Zona Norte</p>
+      <h1 class="hero-title">Espacios verdes que <span>marcan la diferencia</span></h1>
+      <p class="hero-subtitle">
+        Cuidamos los parques, jardines y áreas comunes de los barrios privados y empresas más exigentes
+        del corredor norte. Equipos propios, servicio integral y resultados que se ven todo el año.
+      </p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn btn-primary btn-lg">Solicitar presupuesto</a>
+        <a href="#servicios" class="btn btn-ghost btn-lg">Ver servicios</a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>+15</strong><span>años de experiencia</span></div>
+        <div><strong>+30</strong><span>clientes activos</span></div>
+        <div><strong>+200ha</strong><span>bajo mantenimiento</span></div>
+      </div>
+    </div>
+
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- ============ SERVICIOS ============ -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-eyebrow">Qué hacemos</span>
+        <h2 class="section-title">Servicios integrales de paisajismo y mantenimiento</h2>
+        <p class="section-lead">
+          Un único proveedor para todo el ciclo de cuidado del espacio verde.
+          Planificamos, ejecutamos y supervisamos cada tarea con equipos propios y protocolos profesionales.
+        </p>
+      </header>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 18h18M5 18V9l7-5 7 5v9M9 18v-5h6v5"/></svg>
+          </div>
+          <h3>Mantenimiento integral</h3>
+          <p>Programas anuales adaptados a barrios cerrados y predios corporativos, con supervisor a cargo y reportes mensuales.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l4-4 3 3 9-9M14 4h6v6"/></svg>
+          </div>
+          <h3>Corte de césped</h3>
+          <p>Cortes programados con maquinaria de última generación. Acabado parejo, prolijo y sin daños al terreno.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20M5 8c0 4 3 6 7 6s7-2 7-6"/></svg>
+          </div>
+          <h3>Poda y sanidad arbórea</h3>
+          <p>Podas de formación, mantenimiento y seguridad. Diagnóstico fitosanitario y tratamientos preventivos.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2C8 8 6 12 6 15a6 6 0 0012 0c0-3-2-7-6-13z"/></svg>
+          </div>
+          <h3>Riego automatizado</h3>
+          <p>Diseño, instalación y mantenimiento de sistemas de riego. Optimización del consumo de agua.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12s4-7 9-7 9 7 9 7-4 7-9 7-9-7-9-7z"/><circle cx="12" cy="12" r="2.5"/></svg>
+          </div>
+          <h3>Diseño paisajístico</h3>
+          <p>Proyectos a medida: forestación, canteros, perimetrales, terrazas verdes y renovación de jardines existentes.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 22h16M6 22V10l6-6 6 6v12M10 22v-6h4v6"/></svg>
+          </div>
+          <h3>Limpieza y desmalezado</h3>
+          <p>Limpieza profunda de lotes, perimetrales y áreas comunes. Servicio puntual o programado.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTES ============ -->
+  <section class="section section-clientes" id="clientes">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-eyebrow">Nuestros clientes</span>
+        <h2 class="section-title">Confían en nosotros</h2>
+        <p class="section-lead">
+          Trabajamos para los barrios privados, countries y empresas más reconocidas de la zona norte.
+        </p>
+      </header>
+
+      <div class="clientes-grid">
+        <div class="cliente-card"><span class="cliente-tag">Barrio</span><h3>Rapanui</h3><p>Mantenimiento integral de áreas comunes</p></div>
+        <div class="cliente-card"><span class="cliente-tag">Empresa</span><h3>SC&nbsp;Johnson</h3><p>Predio corporativo y jardines</p></div>
+        <div class="cliente-card"><span class="cliente-tag">Barrio</span><h3>Santa Bárbara</h3><p>Parquización y poda programada</p></div>
+        <div class="cliente-card"><span class="cliente-tag">Country</span><h3>Altamira</h3><p>Mantenimiento de perimetrales y plazas</p></div>
+        <div class="cliente-card"><span class="cliente-tag">Barrio</span><h3>San Gabriel</h3><p>Servicio integral y forestación</p></div>
+        <div class="cliente-card"><span class="cliente-tag">+ Más</span><h3>Y muchos más</h3><p>Sumate a nuestra cartera de clientes</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOSOTROS / POR QUE ============ -->
+  <section class="section section-alt" id="nosotros">
+    <div class="container nosotros-grid">
+      <div class="nosotros-text">
+        <span class="section-eyebrow">Quiénes somos</span>
+        <h2 class="section-title">Más de 15 años cuidando espacios verdes en la zona norte</h2>
+        <p>
+          <strong>Suelos del Norte</strong> nació para dar respuesta a una demanda concreta de los barrios
+          privados y predios corporativos: un servicio de mantenimiento serio, predecible y prolijo.
+          Combinamos equipos propios, personal capacitado y supervisión profesional en cada obra.
+        </p>
+        <p>
+          No tercerizamos lo que importa. Cada cliente tiene un coordinador asignado, un programa anual
+          diseñado a medida y reportes claros para que el consorcio o la gerencia puedan tomar decisiones.
+        </p>
+
+        <ul class="checklist">
+          <li>Equipos y maquinaria propia</li>
+          <li>Personal en relación de dependencia, ART y seguros vigentes</li>
+          <li>Supervisor dedicado por cuenta</li>
+          <li>Reportes mensuales y planes anuales</li>
+          <li>Respuesta ante imprevistos en menos de 48hs</li>
+        </ul>
+
+        <a href="#contacto" class="btn btn-primary">Trabajemos juntos</a>
+      </div>
+
+      <div class="nosotros-image">
+        <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=1200&q=80&auto=format&fit=crop"
+             alt="Equipo de Suelos del Norte trabajando en mantenimiento de espacios verdes"
+             loading="lazy" />
+        <div class="nosotros-badge">
+          <strong>+15</strong>
+          <span>años de experiencia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-eyebrow">Trabajos realizados</span>
+        <h2 class="section-title">Algunos de nuestros proyectos</h2>
+        <p class="section-lead">Una pequeña muestra del trabajo cotidiano en los barrios y empresas que confían en nosotros.</p>
+      </header>
+
+      <div class="gallery">
+        <a class="gallery-item gallery-item-tall" href="#" aria-label="Proyecto de paisajismo">
+          <img src="https://images.unsplash.com/photo-1572979404256-83c0f5e22ed8?w=900&q=80&auto=format&fit=crop" alt="Diseño paisajístico" loading="lazy" />
+          <span class="gallery-caption">Diseño paisajístico</span>
+        </a>
+        <a class="gallery-item" href="#" aria-label="Mantenimiento de césped">
+          <img src="https://images.unsplash.com/photo-1599629954294-14df9ec8bc03?w=900&q=80&auto=format&fit=crop" alt="Corte de césped profesional" loading="lazy" />
+          <span class="gallery-caption">Corte profesional</span>
+        </a>
+        <a class="gallery-item" href="#" aria-label="Poda de árboles">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=900&q=80&auto=format&fit=crop" alt="Poda de árboles" loading="lazy" />
+          <span class="gallery-caption">Poda y sanidad</span>
+        </a>
+        <a class="gallery-item gallery-item-wide" href="#" aria-label="Parque corporativo">
+          <img src="https://images.unsplash.com/photo-1444392061186-9fc38f84f726?w=1400&q=80&auto=format&fit=crop" alt="Parque corporativo" loading="lazy" />
+          <span class="gallery-caption">Predio corporativo</span>
+        </a>
+        <a class="gallery-item" href="#" aria-label="Riego automatizado">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&q=80&auto=format&fit=crop" alt="Riego automatizado" loading="lazy" />
+          <span class="gallery-caption">Riego automatizado</span>
+        </a>
+        <a class="gallery-item" href="#" aria-label="Forestación">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=900&q=80&auto=format&fit=crop" alt="Forestación" loading="lazy" />
+          <span class="gallery-caption">Forestación</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>¿Querés que tu barrio o empresa se vea siempre impecable?</h2>
+        <p>Coordinamos una visita sin cargo y armamos un plan a medida.</p>
+      </div>
+      <a href="#contacto" class="btn btn-light btn-lg">Solicitar visita</a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section section-contacto" id="contacto">
+    <div class="container contacto-grid">
+      <div class="contacto-info">
+        <span class="section-eyebrow">Contacto</span>
+        <h2 class="section-title">Hablemos de tu espacio verde</h2>
+        <p class="section-lead">Respondemos en menos de 24hs hábiles. Coordinamos visita técnica gratuita en zona norte.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </span>
+            <div><strong>Teléfono</strong><a href="tel:+541100000000">+54 11 0000-0000</a></div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
+            </span>
+            <div><strong>Email</strong><a href="mailto:contacto@suelosdelnorte.com.ar">contacto@suelosdelnorte.com.ar</a></div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div><strong>Zona</strong><span>Pilar · Tigre · Escobar · San Isidro</span></div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </span>
+            <div><strong>Horario</strong><span>Lunes a viernes · 8 a 18hs</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contacto-form" id="contactForm" novalidate>
+        <h3>Pedinos un presupuesto</h3>
+
+        <div class="form-row">
+          <label>
+            <span>Nombre y apellido *</span>
+            <input type="text" name="nombre" required placeholder="Tu nombre" />
+          </label>
+        </div>
+
+        <div class="form-row form-row-2">
+          <label>
+            <span>Email *</span>
+            <input type="email" name="email" required placeholder="tu@email.com" />
+          </label>
+          <label>
+            <span>Teléfono</span>
+            <input type="tel" name="telefono" placeholder="+54 11 ..." />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Barrio o empresa</span>
+            <input type="text" name="empresa" placeholder="Nombre del barrio, country o empresa" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Servicio que te interesa</span>
+            <select name="servicio">
+              <option value="">Elegí una opción</option>
+              <option>Mantenimiento integral</option>
+              <option>Corte de césped</option>
+              <option>Poda y sanidad arbórea</option>
+              <option>Riego automatizado</option>
+              <option>Diseño paisajístico</option>
+              <option>Limpieza y desmalezado</option>
+              <option>Otro</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Contanos sobre tu proyecto</span>
+            <textarea name="mensaje" rows="4" placeholder="Superficie aproximada, frecuencia deseada, particularidades del lugar..."></textarea>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar consulta</button>
+        <p class="form-feedback" id="formFeedback" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#inicio" class="logo logo-footer">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2 C 9 9, 6 16, 16 30 C 26 16, 23 9, 16 2 Z" fill="currentColor"/>
+              <path d="M16 30 L 16 14" stroke="#0d2818" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <strong>Suelos del Norte</strong>
+            <small>Espacios verdes</small>
+          </span>
+        </a>
+        <p class="footer-tagline">Mantenimiento profesional de espacios verdes para barrios privados y empresas en la zona norte.</p>
+      </div>
+
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Mantenimiento integral</a></li>
+          <li><a href="#servicios">Corte de césped</a></li>
+          <li><a href="#servicios">Poda y sanidad</a></li>
+          <li><a href="#servicios">Riego automatizado</a></li>
+          <li><a href="#servicios">Paisajismo</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#nosotros">Sobre nosotros</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer-contact">
+          <li><a href="tel:+541100000000">+54 11 0000-0000</a></li>
+          <li><a href="mailto:contacto@suelosdelnorte.com.ar">contacto@suelosdelnorte.com.ar</a></li>
+          <li>Pilar · Tigre · Escobar · San Isidro</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Suelos del Norte. Todos los derechos reservados.</p>
+        <p class="footer-credit">Mantenimiento de espacios verdes · Zona Norte, Buenos Aires</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/541100000000?text=Hola!%20Quisiera%20pedir%20un%20presupuesto" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163A11.867 11.867 0 010 12C0 5.373 5.373 0 12 0c3.193 0 6.197 1.244 8.457 3.504A11.892 11.892 0 0124 11.94c-.003 6.627-5.376 12-12.003 12a11.94 11.94 0 01-5.71-1.452L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.885a9.86 9.86 0 001.516 5.273l-.999 3.648 3.972-.621zM18.45 14.74c-.123-.06-.733-.361-1.464-.638-.731-.276-1.262-.413-1.793.413-.531.825-2.062 2.598-2.527 3.13-.466.531-.93.598-1.661.199-.732-.398-3.082-1.137-5.873-3.624-.992-.886-1.66-1.98-1.852-2.314-.198-.331-.021-.51.146-.674.151-.151.331-.396.495-.595.166-.198.221-.341.331-.567.111-.227.056-.426-.027-.595-.084-.169-.741-1.785-1.014-2.444-.267-.643-.539-.555-.741-.566l-.629-.012c-.219 0-.572.083-.871.413-.299.331-1.142 1.117-1.142 2.722 0 1.604 1.169 3.157 1.331 3.376.166.221 2.301 3.524 5.585 4.94.781.337 1.39.539 1.866.689.783.249 1.495.213 2.06.129.629-.094 1.93-.789 2.205-1.55.275-.762.275-1.413.193-1.55-.082-.137-.299-.219-.624-.382z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
